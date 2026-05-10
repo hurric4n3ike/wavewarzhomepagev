@@ -235,9 +235,9 @@ const REST_OF_PAGE_HTML = `
     </div>
     <div class="sched-platforms">
       <span style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-right:2px;">Watch on</span>
-      <a href="https://x.com" target="_blank" class="plat-badge"><span class="plat-dot"></span>X</a>
-      <a href="https://youtube.com" target="_blank" class="plat-badge"><span class="plat-dot"></span>YouTube</a>
-      <a href="https://twitch.tv" target="_blank" class="plat-badge"><span class="plat-dot"></span>Twitch</a>
+      <a href="https://x.com/wavewarz" target="_blank" class="plat-badge"><span class="plat-dot"></span>X</a>
+      <a href="https://www.youtube.com/@wavewarz" target="_blank" class="plat-badge"><span class="plat-dot"></span>YouTube</a>
+      <a href="https://www.twitch.tv/wavewarzofficial" target="_blank" class="plat-badge"><span class="plat-dot"></span>Twitch</a>
     </div>
   </div>
 </div>
@@ -402,6 +402,7 @@ const REST_OF_PAGE_HTML = `
       <img src="/assets/logo-transparent.png" alt="WaveWarz" style="height:28px;margin-bottom:10px;filter:drop-shadow(0 0 8px rgba(149,254,124,.3));">
       <p style="font-size:12px;color:#6b7280;max-width:200px;line-height:1.5;">The first music market arena on Solana.</p>
     </div>
+    <!--
     <div class="footer-col">
       <h4>About WaveWarz</h4>
       <a href="#">How It Works</a>
@@ -409,6 +410,7 @@ const REST_OF_PAGE_HTML = `
       <a href="#">For Traders</a>
       <a href="/quick-battles">Quick BattleZ</a>
     </div>
+    -->
     <div class="footer-col">
       <h4>Quick Links</h4>
       <a href="/v2/community/create">Launch a Battle</a>
@@ -417,9 +419,9 @@ const REST_OF_PAGE_HTML = `
     </div>
     <div class="footer-col">
       <h4>Follow</h4>
-      <a href="https://x.com" target="_blank">X (Twitter)</a>
-      <a href="https://youtube.com" target="_blank">YouTube</a>
-      <a href="https://twitch.tv" target="_blank">Twitch</a>
+      <a href="https://x.com/wavewarz" target="_blank">X (Twitter)</a>
+      <a href="https://www.youtube.com/@wavewarz" target="_blank">YouTube</a>
+      <a href="https://www.twitch.tv/wavewarzofficial" target="_blank">Twitch</a>
     </div>
   </div>
   <div class="footer-bottom">© 2026 WaveWarz · Live on Solana Mainnet · <a href="#" style="color:#6b7280;">Terms</a> · <a href="#" style="color:#6b7280;">Privacy</a></div>
